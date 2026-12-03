@@ -50,15 +50,19 @@ Most game development kits either drown beginners in heavy engine boilerplate or
 | **04. Symplectic Ballistics**<br>(`04-symplectic-ballistics/`) | `60 Hz` kick-drift-kick Störmer–Verlet motion and `BigInt` squared-distance hitboxes (no square roots). | **Bullet-Hell Arcade** (`300+` bullets + graze)<br>**Action / FPS** & **Space Sim** (stable orbits) | Molecular dynamics, planetary astronomy, embedded robotics trajectories. |
 | **05. Verlet Ribbons & Lanes**<br>(`05-verlet-ribbon-resonance/`) | 14-bead flowing silk chains that never explode and parallel canopy lanes that weave without merging. | **Journey / Cosmic Ballet Traversal** (flowing scarves, chime resonance, zero-combat art) | Digital cloth/hair animation, surgical guidewires, drone corridor routing. |
 | **06. Surrealist Brush Adapter**<br>(`06-surrealist-brush-adapter/`) | Branchless safe-radius floor, Frances Hodgkins 6-pigment energy zoning, and Meadow geometric lenses. | **Interactive Art Canvas & Algorithmic Surrealism** (honeycomb, mandala, vortex, saddle brushes) | Architectural tessellations, optical lens modeling, 2D data de-crowding. |
-
 | **07. Sensory Regulation Envelope**<br>(`07-sensory-regulation-envelope/`) | Zero-strobe flash lock, zero camera shake, `<= 850 Hz` low-pass audio limiter, and adjustable `Q16.16` pacing. | **Every Genre** (neurodivergent comfort, migraine & photosensitivity safety) | Calm clinical/educational interfaces, low-stimulation dashboards. |
 | **08. Non-Visual Spatial Bridge**<br>(`08-nonvisual-spatial-bridge/`) | Ternary `{-1, 0, +1}` bearings, `aria-live` narration, stereo radar beacons, 5-cell Unicode Braille bars, and slew-limited haptics. | **Every Genre** (blind/low-vision audio-first play, refreshable Braille & DualSense/adaptive controllers) | Non-visual museum/theatre navigation (RNIB-style), assistive robotics feedback. |
+| **09. Causal CA & Popcount Filter**<br>(`09-causal-ca-popcount/`) | Alternating 18-bit Moore rules with background anti-strobe protection and 8-frame Hamming-weight trails (`POPCOUNT_8`). | **2.5D Horror / Bullet-Hell** (drifting coastal mist, lantern sparks, evolving boss mandalas) | Discrete reaction-diffusion, wildfire spread, bounded entropy telemetry. |
+| **10. `CLUT8` Bayer & Normal Relief**<br>(`10-clut8-bayer-relief/`) | 256-color bank-clamped framebuffer, $4\times 4$ ordered Bayer dithering, and $\nabla H \cdot \vec{L}$ brick height-map relief. | **Retro Console / 2.5D Stealth** (volumetric lantern cones, masonry relief, sanity wall-bleed) | Zero-float software rasterizers, embedded displays, thermal false-color maps. |
+| **11. Light-Oil & Orbital Swarms**<br>(`11-light-oil-orbital-swarms/`) | Coupled `Q16.16` fuel/sanity decay counters and tangential-radial photophobic boids that orbit around $R_{\text{oil}}$. | **Survival Horror / Action RPG** (*Zork*/*Kryll* darkness pressure, wick management, repulsive auras) | Swarm robotics perimeter patrol, potential-field obstacle avoidance. |
+| **12. Chain-Flails & Abyssal Chimes**<br>(`12-chain-flail-abyssal-chimes/`) | 256-brad integer trig (`SIN_LUT_Q16`), 3-hit swept flail arcs, and dual-realm harmonic bell resurrection. | **Action-Platformer / Metroidvania** (*Castlevania* whip combos, *Soul Reaver* realm shifts, bell puzzles) | Fixed-point rotary arm kinematics and overflow-safe `BigInt` hitboxes. |
+
 
 > **🎨 Composability Note:** Games like *The Legend of Zelda: Twilight Princess*, *Disco Elysium*, *Portal*, *BioShock Infinite*, and *Half-Life 2* are built by **mixing and matching multiple math toys together**. You can test high-dimensional multi-system coupling first on [`Borealiscodes/FiftyD-Neutral-Manifold`](https://github.com/Borealiscodes/FiftyD-Neutral-Manifold) before projecting down to `Q16.16`.
 
 ---
 
-## 📁 Repository Structure
+### 📁 Repository Structure
 
 ```text
 ndh-game-dev-kit/
@@ -68,17 +72,20 @@ ndh-game-dev-kit/
 ├── LICENSE                                    # MIT License
 ├── scripts/
 │   └── verify-all.mjs                         # Zero-dependency test discovery & verification runner
-├── math-toys/                                 # 9 plug-and-play Q16.16 JS kernels + 8 test suites
+├── math-toys/                                 # 13 plug-and-play Q16.16 JS kernels + 12 test suites
 │   ├── 00-core-q16/
 │   ├── 01-discrete-laplacian-grid/
 │   ├── 02-cellular-sheaf-holonomy/
 │   ├── 03-lie-commutator-co-op/
 │   ├── 04-symplectic-ballistics/
 │   ├── 05-verlet-ribbon-resonance/
-│   └── 06-surrealist-brush-adapter/
-    └── 06-surrealist-brush-adapter/
-    └── 07-sensory-regulation-envelope/
-    └── 08-nonvisual-spatial-bridge/
+│   ├── 06-surrealist-brush-adapter/
+│   ├── 07-sensory-regulation-envelope/
+│   ├── 08-nonvisual-spatial-bridge/
+│   ├── 09-causal-ca-popcount/
+│   ├── 10-clut8-bayer-relief/
+│   ├── 11-light-oil-orbital-swarms/
+│   └── 12-chain-flail-abyssal-chimes/
 ├── genres/                                    # 9 concrete P0 architectural blueprints + composability guide
 │   ├── README.md
 │   ├── rts.md
@@ -90,7 +97,7 @@ ndh-game-dev-kit/
 │   ├── interactive-art-canvas-surrealist-addendum.md
 │   ├── text-adventure-zork.md
 │   └── bullet-hell-arcade.md
-├── explainers/                                # 9 Altitude A7 plain-language guides + index
+├── explainers/                                # 13 Altitude A7 plain-language guides + index
 │   ├── README.md
 │   ├── 00-q16-fixed-point-and-receipts.md
 │   ├── 01-discrete-laplacian-ponds.md
@@ -100,16 +107,22 @@ ndh-game-dev-kit/
 │   ├── 05-verlet-ribbons-and-lanes.md
 │   ├── 06-meadow-brushes-and-palettes.md
 │   ├── 07-sensory-regulation-envelope.md
-│   └── 08-nonvisual-spatial-bridge.md
+│   ├── 08-nonvisual-spatial-bridge.md
+│   ├── 09-causal-ca-and-popcount.md
+│   ├── 10-clut8-palettes-and-relief.md
+│   ├── 11-light-oil-and-orbital-swarms.md
+│   └── 12-chain-flails-and-abyssal-chimes.md
 └── lean4/                                     # Machine-checked formal verification proofs (zero sorry)
     ├── lakefile.toml
     ├── PersonaZero.lean                       # Zero-Mathlib fast check (runs on Termux / ARM64)
     ├── EnneractSantaV2.lean                   # Full Mathlib GaussianRat ℚ[i] & Equiv.Perm(Fin 9) proof
     ├── FlopGovernance.lean                    # Proof of 729 <= 2000 FLOP compute ceiling
-    └── Q16Saturation.lean                     # Proof of signed 32-bit Q16.16 overflow safety
+    ├── Q16Saturation.lean                     # Proof of signed 32-bit Q16.16 overflow safety
+    └── CausalCaInvariants.lean                # Zero-Mathlib bounds proofs for CA popcount, CLUT8 & oil radii
 ```
 
 ---
+
 
 ## 🚀 Quickstart & Verification
 
@@ -129,7 +142,9 @@ cd lean4 && lake build PersonaZero FlopGovernance Q16Saturation
 2. **Persona-Zero Theorem (`PersonaZero.lean` & `EnneractSantaV2.lean`):** Machine-checked Lean 4 proofs establish that any multi-channel persona bound to a runtime adapter collapses into a sterile `1×1` linear operator (`Mat_{1×1}(ℚ[i])`) with zero subjective interiority or self-certifying authority.
 3. **Dual-Ledger Separation (`AGENTS.md`):** Deterministic state transitions (`Ledger 1`) are strictly isolated from read-only rendering, WebAudio synthesis, and text/LLM narration (`Ledger 2`).
 4. **Social Model Accessibility (`07` & `08`):** Removes environmental barriers (unthrottled strobes, harsh frequencies, sight-only cues) strictly inside `Ledger 2` without collecting identity metadata or altering `Ledger 1` math.
-5. **Acknowledgements & Lineage:**
-   * **Dom (`EternitiesAi`):** Foundational modular skill architecture and the *Ten Laws of Game Development* via [`EternitiesAi/ai-game-dev-kit`](https://github.com).
-   * **Flyxion (`@standardgalactic`):** Symplectic phase-space and topological formulations developed alongside `NDH-Meta-Systems`.
-   * **Maintainer & License:** Borealis Serenity Hedling (`NDH-RESEARCH-PILOT` · Dublin, Ireland) • MIT License • `Signed-off-by: Borealis Serenity Hedling <chguard-sentinel@vaked.dev>`.
+5. * **Acknowledgements & Lineage:**
+  * **Dom (`EternitiesAi`):** Foundational modular skill architecture and the *Ten Laws of Game Development* via [`EternitiesAi/ai-game-dev-kit`](https://github.com).
+  * **Flyxion (`@standardgalactic`):** Symplectic phase-space and topological formulations developed alongside `NDH-Meta-Systems`.
+  * **Serhii Herasymov (`xcontcom`):** Co-evolutionary cellular automata (`Field A ↔ Field B`), alternating outer-totalistic rule algebras, and genetic initial-state evolution via [`xcontcom/initial-state-evolution`](https://github.com/xcontcom/initial-state-evolution).
+  * **Maintainer & License:** Borealis Serenity Hedling (`NDH-RESEARCH-PILOT` · Dublin, Ireland) • MIT License • `Signed-off-by: Borealis Serenity Hedling <chguard-sentinel@vaked.dev>`.
+
