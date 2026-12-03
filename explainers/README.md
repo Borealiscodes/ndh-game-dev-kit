@@ -18,6 +18,11 @@ Every file in this folder translates one zero-float kernel from `math-toys/` int
 | **05** | [`05-verlet-ribbons-and-lanes.md`](05-verlet-ribbons-and-lanes.md) | **Flowing Silk Scarves & Parallel Lanes** | `05-verlet-ribbon-resonance/verlet-ribbon.js` | `Journey`-style Traversal, `Art Canvas`, grappling ropes |
 | **06** | [`06-meadow-brushes-and-palettes.md`](06-meadow-brushes-and-palettes.md) | **Kaleidoscope Geometry & Safe Radii** | `06-surrealist-brush-adapter/surrealist-brush-adapter.js` | `Interactive Art Canvas`, generative magic/rune tools |
 
+| **09. Causal CA & Popcount Filter**<br>(`09-causal-ca-popcount/`) | Alternating 18-bit Moore rules with background anti-strobe protection and 8-frame Hamming-weight trails (`POPCOUNT_8`). | **2.5D Horror / Bullet-Hell** (drifting coastal mist, lantern sparks, evolving boss mandalas) | Discrete reaction-diffusion, wildfire spread, bounded entropy telemetry. |
+| **10. `CLUT8` Bayer & Normal Relief**<br>(`10-clut8-bayer-relief/`) | 256-color bank-clamped framebuffer, $4\times 4$ ordered Bayer dithering, and $\nabla H \cdot \vec{L}$ brick height-map relief. | **Retro Console / 2.5D Stealth** (volumetric lantern cones, masonry relief, sanity wall-bleed) | Zero-float software rasterizers, embedded displays, thermal false-color maps. |
+| **11. Light-Oil & Orbital Swarms**<br>(`11-light-oil-orbital-swarms/`) | Coupled `Q16.16` fuel/sanity decay counters and tangential-radial photophobic boids that orbit around $R_{\text{oil}}$. | **Survival Horror / Action RPG** (*Zork*/*Kryll* darkness pressure, wick management, repulsive auras) | Swarm robotics perimeter patrol, potential-field obstacle avoidance. |
+| **12. Chain-Flails & Abyssal Chimes**<br>(`12-chain-flail-abyssal-chimes/`) | 256-brad integer trig (`SIN_LUT_Q16`), 3-hit swept flail arcs, and dual-realm harmonic bell resurrection. | **Action-Platformer / Metroidvania** (*Castlevania* whip combos, *Soul Reaver* realm shifts, bell puzzles) | Fixed-point rotary arm kinematics and overflow-safe `BigInt` hitboxes. |
+
 ---
 
 ## 🧭 How to Use These Guides
