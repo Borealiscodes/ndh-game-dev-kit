@@ -1,3 +1,11 @@
+### ⚠️ Toys 09-12 are undergoing testing concurrently in these repositories 
+
+https://github.com/Borealiscodes/initial-state-evolution/tree/main/Tinkering
+
+https://github.com/Borealiscodes/Harbor-Lantern-Pocket-World
+
+---
+
 > ### 🧪 RELEASE v2.1.0-exp — CORE VERIFIED (`00`–`06`) & EXPERIMENTAL ACCESSIBILITY PRE-RELEASE (`07`–`08`)
 > **Status:** Core `v2.0.0` Stable (`00`–`06`) + `v2.1.0-exp` Experimental Pre-Release (`07`–`08`) • Zero-Float `Q16.16` • Agent-Agnostic • Engine-Agnostic  
 > 
