@@ -1,3 +1,7 @@
+ ## ⚠️ Not Authoritative written to explore possible futures 
+
+ ---
+ 
 # Bridging Formal Determinism, Agentic Workflows, and Accessible Runtimes: Positioning `ndh-
 game-dev-kit` as a Reference Nexus
 **Author:** Ecosystem & Architecture Review
